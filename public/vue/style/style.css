@@ -1,0 +1,51 @@
+#mapid {
+    height: 600px;
+    width: 100%;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#info {
+    padding: 5px;
+    width: 100%;
+    height: 20px;
+    font-family: monospace;
+}
+
+.btn-login {
+    background-color: #4a82df;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.btn-login:hover {
+    background-color: #336bc4;
+}
+
+
+#btnProche {
+    background-color: #4a82df;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+#btnProche:hover {
+    background-color: #336bc4;
+}

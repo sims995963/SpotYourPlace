@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Liste des parkings - Park'Metz</title>
+  <link rel="stylesheet" href="./style/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css" />
+</head>
+<body>
+  <button id="btnProche">Trouver parking le plus proche</button>
+  <input type="text" id="parkingSearch" placeholder="Rechercher un parking..." list="parkingList" />
+  <datalist id="parkingList"></datalist>
+  <button id="btnGuidage">Lancer le guidage</button>
+  <button class="btn-login" onclick="window.location.href='connexion.html'">Se connecter</button>
+  
+
+  <div id="mapid"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.min.js"></script>
+  <script src="https://rawgit.com/bbecquet/Leaflet.RotatedMarker/master/leaflet.rotatedMarker.js"></script>
+
+  <script type="module" src="../js/main.js"></script>
+
+</body>
+</html>
