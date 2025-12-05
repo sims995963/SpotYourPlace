@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "nom": "Parking République",
+        "latitude": 49.11942,
+        "longitude": 6.17389,
+        "places_totales": 350,
+        "places_libres": 120,
+        "type": "souterrain"
+    },
+    {
+        "id": 2,
+        "nom": "Parking Centre Saint-Jacques",
+        "latitude": 49.12011,
+        "longitude": 6.17548,
+        "places_totales": 500,
+        "places_libres": 87,
+        "type": "souterrain"
+    },
+    {
+        "id": 3,
+        "nom": "Parking Coislin",
+        "latitude": 49.11756,
+        "longitude": 6.17594,
+        "places_totales": 430,
+        "places_libres": 155,
+        "type": "extérieur"
+    },
+    {
+        "id": 4,
+        "nom": "Parking du Théâtre",
+        "latitude": 49.12116,
+        "longitude": 6.17114,
+        "places_totales": 250,
+        "places_libres": 64,
+        "type": "souterrain"
+    },
+    {
+        "id": 5,
+        "nom": "Parking Arsenal",
+        "latitude": 49.11676,
+        "longitude": 6.16787,
+        "places_totales": 350,
+        "places_libres": 98,
+        "type": "extérieur"
+    },
+    {
+        "id": 6,
+        "nom": "Parking Musée Pompidou",
+        "latitude": 49.10867,
+        "longitude": 6.18122,
+        "places_totales": 450,
+        "places_libres": 230,
+        "type": "extérieur"
+    },
+    {
+        "id": 7,
+        "nom": "Parking Mettis - Centre Pompidou",
+        "latitude": 49.10913,
+        "longitude": 6.18312,
+        "places_totales": 600,
+        "places_libres": 350,
+        "type": "extérieur"
+    },
+    {
+        "id": 8,
+        "nom": "Parking Gare - Charles de Gaulle",
+        "latitude": 49.11041,
+        "longitude": 6.17762,
+        "places_totales": 520,
+        "places_libres": 112,
+        "type": "souterrain"
+    },
+    {
+        "id": 9,
+        "nom": "Parking Place Mazelle",
+        "latitude": 49.11977,
+        "longitude": 6.18419,
+        "places_totales": 300,
+        "places_libres": 90,
+        "type": "extérieur"
+    },
+    {
+        "id": 10,
+        "nom": "Parking Place de la Comédie",
+        "latitude": 49.12091,
+        "longitude": 6.17322,
+        "places_totales": 200,
+        "places_libres": 75,
+        "type": "extérieur"
+    },
+    {
+        "id": 11,
+        "nom": "Parking Cathédrale - Saint-Etienne",
+        "latitude": 49.12194,
+        "longitude": 6.17678,
+        "places_totales": 420,
+        "places_libres": 140,
+        "type": "souterrain"
+    },
+    {
+        "id": 12,
+        "nom": "Parking Marché Couvert",
+        "latitude": 49.12264,
+        "longitude": 6.17819,
+        "places_totales": 250,
+        "places_libres": 60,
+        "type": "extérieur"
+    }
+]

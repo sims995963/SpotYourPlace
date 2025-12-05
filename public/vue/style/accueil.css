@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d3d3d3;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: relative;
+    background-color: grey;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header h1 {
+    font-weight: bold;
+    margin: 0;
+    font-size: 24px;
+}
+
+#btn-carte {
+    background-color: #4a82df;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+#btn-carte:hover {
+    background-color: #336bc4;
+}
+
+
+.btn-login {
+    background-color: #4a82df;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.btn-login:hover {
+    background-color: #336bc4;
+}
+
+
+main {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.geo-bouton {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.instruction {
+    background-color: white;
+    margin: 15px auto;
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: black;
+}
+
+.go-bouton {
+    background-color: #808080;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #d3d3d3;
+    border-top: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 60px;
+    font-size: 14px;
+}
+
+.contact-objet {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icone-cercle {
+    background-color: black;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+}

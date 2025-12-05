@@ -1,0 +1,72 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#mapid {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 1;
+}
+
+
+.btn-login {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 9999;
+    background-color: #4a82df;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+
+.btn-controls {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    max-width: 300px;
+    gap: 12px;
+}
+
+
+.btn-controls button,
+.btn-controls input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+
+.btn-controls button {
+    background-color: #4a82df;
+    color: white;
+}
+
+.btn-controls button:hover {
+    background-color: #336bc4;
+}
+
+
+.btn-controls input {
+    background: white;
+    color: black;
+}

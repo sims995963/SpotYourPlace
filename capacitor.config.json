@@ -1,0 +1,6 @@
+{
+  "appId": "com.moi.spotuplace",
+  "appName": "Spot U Place",
+  "webDir": "public",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,83 @@
+body {
+        font-family: Arial, sans-serif;
+        background-color: #d3d3d3;
+        color: black;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        background-color: white;
+        padding: 30px 40px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px black;
+        width: 320px;
+        box-sizing: border-box;
+        user-select: none;
+    }
+
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 10px 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    .bouton-connexion {
+        width: 100%;
+        background-color: #4a82df;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        margin-bottom: 15px;
+    }
+
+    .separateur {
+        text-align: center;
+        margin-bottom: 15px;
+        font-size: 14px;
+        color: #333;
+        border-bottom: 1px solid #ccc;
+        line-height: 0.1em;
+        margin: 20px 0;
+    }
+
+    .separateur span {
+        background:#fff;
+        padding:0 10px;
+    }
+
+    .bouton-cree {
+        width: 100%;
+        background-color: #4a82df;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        font-weight: normal;
+        margin-bottom: 20px;
+    }
+    .lien-accueil {
+        display: block;
+        text-align: center;
+        font-size: 14px;
+        color: #4a82df;
+        text-decoration: none;
+        cursor: pointer;
+    }
+    
+    .lien-accueil:hover {
+        text-decoration: underline;
+    }
